@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30
+
+- Corrected the SHA256SUMS entry for resources/opt-and-stem-opt.md after checking the exact public file bytes and Git blob identity. The checklist itself is unchanged.
+- Verified all five covered text files against the regenerated checksum list. This is an integrity repair, not a policy update or a new article.
+- DOL disclosure data and the H-1B Advisor entry pages were readable during this review. Six other cited government endpoints returned 403 to the review tool; existing policy verification dates remain unchanged and no broken-link or current-eligibility conclusion is claimed.
+
 ## 2026-11-23
 
 - Added a reader navigation section for the newly published Landin Career work-authorization and sponsorship communication guide, including its fact-card and clarification exercises.
