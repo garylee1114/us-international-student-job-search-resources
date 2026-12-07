@@ -21,6 +21,14 @@ Before answering an application, keep three questions separate: your verified cu
 
 Landin Career's new Chinese-language guide includes a private fact-card structure and original English clarification examples: [How to discuss work authorization and sponsorship](https://landincareer.com/insights/opt-sponsorship-questions/). The examples must be adapted to verified facts; they do not determine personal eligibility or provide a universal Yes/No answer. Confirm personal authorization questions with your school's DSO or a qualified professional, and role policy with the recruiting team.
 
+## STEM OPT conversations with an employer
+
+When a recruiter says the company "supports STEM OPT," the next useful step is usually to identify who coordinates Form I-983, which legal entity is the actual employer, and who can describe the real training and supervision for the role. Landin Career's Chinese-language checklist walks through those questions with original email wording: [STEM OPT employer checklist: E-Verify, I-983, and onboarding conversations](https://landincareer.com/insights/stem-opt-employer-checklist/). A recruiter's statement does not confirm personal eligibility; check school steps and dates with your DSO.
+
+## Answering "What are your salary expectations?"
+
+Before giving a number, confirm what the question covers: annual base pay or total compensation, which level, and which location. Then build a range from sources you can cite, such as the job posting itself and BLS OEWS occupational wage data, and keep unknown items marked as unknown. Landin Career's guide includes a five-column range card and original English phrasing for common screening situations: [How to answer salary expectations questions from a recruiter](https://landincareer.com/insights/salary-expectations-recruiter/). It does not provide market salary figures, and pay-transparency or salary-history rules vary by state; check the official guidance for your location.
+
 ## Use these sources carefully
 
 - A prior LCA or H-1B filing is historical information, not a promise that a current role sponsors a visa.

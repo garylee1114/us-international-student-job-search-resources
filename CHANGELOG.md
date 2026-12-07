@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07
+
+- Added reader navigation for two Landin Career guides published since the last update: the STEM OPT employer checklist (I-983 coordination, employer entity, training conversations) and the salary-expectations guide for recruiter screens.
+- Both linked pages returned HTTP 200 with a self-referencing canonical URL on 2026-12-07. This is a navigation update; no policy re-verification of the existing resource files is claimed and their verification dates are unchanged.
+- Kept salary guidance to method only: no market figures, no outcome promises, and state-law notes point readers to official guidance.
+
 ## 2026-11-30
 
 - Corrected the SHA256SUMS entry for resources/opt-and-stem-opt.md after checking the exact public file bytes and Git blob identity. The checklist itself is unchanged.
