@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-25
+
+- Added reader navigation for four Landin Career guides published in December: resume screening without sponsorship, checking for ghost postings, the holiday-season job search, and follow-up timing around holiday dates.
+- All four linked pages returned HTTP 200 on 2026-12-25. This is a navigation update; no policy re-verification of the existing resource files is claimed and their verification dates are unchanged.
+
 ## 2026-12-07
 
 - Added reader navigation for two Landin Career guides published since the last update: the STEM OPT employer checklist (I-983 coordination, employer entity, training conversations) and the salary-expectations guide for recruiter screens.

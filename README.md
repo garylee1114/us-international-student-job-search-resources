@@ -29,6 +29,17 @@ When a recruiter says the company "supports STEM OPT," the next useful step is u
 
 Before giving a number, confirm what the question covers: annual base pay or total compensation, which level, and which location. Then build a range from sources you can cite, such as the job posting itself and BLS OEWS occupational wage data, and keep unknown items marked as unknown. Landin Career's guide includes a five-column range card and original English phrasing for common screening situations: [How to answer salary expectations questions from a recruiter](https://landincareer.com/insights/salary-expectations-recruiter/). It does not provide market salary figures, and pay-transparency or salary-history rules vary by state; check the official guidance for your location.
 
+## Screening, ghost postings, follow-up and the holiday window
+
+Four Chinese-language guides added in December 2026:
+
+- What a first resume pass looks for when you may need sponsorship: [no-sponsor resume screening](https://landincareer.com/insights/no-sponsor-resume-screening/)
+- Three checks before you tailor a resume to a posting that may not be hiring: [ghost job postings check](https://landincareer.com/insights/ghost-job-postings-check/)
+- Applying between Christmas and New Year: [holiday-season job search](https://landincareer.com/insights/holiday-season-job-search/)
+- Which day to send a follow-up when you interviewed before the break: [follow-up around holiday dates](https://landincareer.com/insights/interview-follow-up-holiday-dates/)
+
+The timing suggestions are practical heuristics, not employer policy. Follow any date the employer has given you.
+
 ## Use these sources carefully
 
 - A prior LCA or H-1B filing is historical information, not a promise that a current role sponsors a visa.
