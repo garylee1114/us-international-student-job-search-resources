@@ -40,6 +40,16 @@ Four Chinese-language guides added in December 2026:
 
 The timing suggestions are practical heuristics, not employer policy. Follow any date the employer has given you.
 
+## English editions
+
+English articles on the Landin Career site, for readers who prefer not to use the Chinese-language pages:
+
+- Matching resume evidence to a posting: [tailor your resume to a job description](https://landincareer.com/en/insights/tailor-resume-to-job-description/)
+- Planning around the 90-day OPT unemployment limit: [job search help on OPT](https://landincareer.com/en/insights/opt-job-search-help/)
+- Reading public employer records without treating them as promises: [find H-1B sponsor jobs](https://landincareer.com/en/insights/find-h1b-sponsor-jobs/)
+- Preparing your side of the interview: [questions to ask the interviewer](https://landincareer.com/en/insights/questions-to-ask-interviewer/)
+- Before you name a number: [salary expectations in a recruiter screen](https://landincareer.com/en/insights/salary-expectations-recruiter/)
+
 ## Use these sources carefully
 
 - A prior LCA or H-1B filing is historical information, not a promise that a current role sponsors a visa.

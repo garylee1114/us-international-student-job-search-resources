@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26
+
+- Added an "English editions" section linking five English articles: resume tailoring, OPT job search, H-1B sponsor research, interviewer questions, and salary expectations.
+- All five pages returned HTTP 200 on 2026-12-26. This is a navigation update; no policy re-verification of the existing resource files is claimed and their verification dates are unchanged.
+
 ## 2026-12-25
 
 - Added reader navigation for four Landin Career guides published in December: resume screening without sponsorship, checking for ghost postings, the holiday-season job search, and follow-up timing around holiday dates.
