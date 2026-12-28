@@ -40,6 +40,14 @@ Four Chinese-language guides added in December 2026:
 
 The timing suggestions are practical heuristics, not employer policy. Follow any date the employer has given you.
 
+## Before January applications
+
+Chinese-language guides for the weeks around the new year:
+
+- Three things to prepare before recruiters return in January: [January application prep](https://landincareer.com/insights/jan-prep-three-things/)
+- Applied a week or two ago and heard nothing: [what to check first](https://landincareer.com/insights/no-response-after-applying/)
+- Keeping a count of OPT unemployment days and planning the search around it: [the 90-day counter](https://landincareer.com/insights/opt-unemployment-90-days-counter/). Confirm your own day count and dates with your school's DSO.
+
 ## English editions
 
 English articles on the Landin Career site, for readers who prefer not to use the Chinese-language pages:

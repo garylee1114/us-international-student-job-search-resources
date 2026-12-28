@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28
+
+- Added a "Before January applications" section linking three Chinese-language Landin Career guides: January application prep, no response after applying, and the 90-day OPT unemployment counter.
+- All three pages returned HTTP 200 on 2026-12-28. This is a navigation update; no policy re-verification of the existing resource files is claimed and their verification dates are unchanged.
+
 ## 2026-12-26
 
 - Added an "English editions" section linking five English articles: resume tailoring, OPT job search, H-1B sponsor research, interviewer questions, and salary expectations.
