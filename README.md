@@ -4,6 +4,10 @@ Maintained by [Landin Career](https://landincareer.com).
 
 This is a reader-facing starting point for U.S. international-student job-search preparation. It links to government sources and provides an original blank resume structure. It does not replace advice from a school DSO, immigration lawyer, employer, or government agency.
 
+## Resume mini-diagnosis
+
+[Landin Career resume mini-diagnosis](https://landincareer.com/resume-diagnosis/): 原价 $29，现在限量 $9.9. I read your resume the way a recruiter does and point out the problems; the report is sent by email within 24 hours.
+
 ## Start here
 
 1. [OPT and STEM OPT: a verification checklist](resources/opt-and-stem-opt.md)
